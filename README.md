@@ -1,37 +1,62 @@
-## Welcome to GitHub Pages
+# AnimeBlog
 
-You can use the [editor on GitHub](https://github.com/AarshOza/AnimeBlog/edit/master/README.md) to maintain and preview the content for your website in Markdown files.
+A landing page for an imagined anime and manga blog. I first built it in 2020 while learning HTML and Bootstrap.
 
-Whenever you commit to this repository, GitHub Pages will run [Jekyll](https://jekyllrb.com/) to rebuild the pages in your site, from the content in your Markdown files.
+**Live:** https://anime-blog.vercel.app
 
-### Markdown
+It is a design only: there is no blog behind it, and subscribe and the links to social sites are placeholders. The contact form is real and emails me through [EmailJS](https://www.emailjs.com).
 
-Markdown is a lightweight and easy-to-use syntax for styling your writing. It includes conventions for
+![The top of the page](docs/home.png)
 
-```markdown
-Syntax highlighted code block
+| Contact form | Phone |
+|---|---|
+| ![The contact form](docs/contact.png) | <img src="docs/phone.png" alt="The page on a phone screen" width="260"> |
 
-# Header 1
-## Header 2
-### Header 3
+<details>
+<summary>The whole page</summary>
 
-- Bulleted
-- List
+![The whole page](docs/full.jpg)
 
-1. Numbered
-2. List
+</details>
 
-**Bold** and _Italic_ and `Code` text
+## Run
 
-[Link](url) and ![Image](src)
+Needs Node 26 (LTS). With nvm, run `nvm install` in this folder.
+
+```sh
+npm install
+npm start          # http://localhost:5173
+npm run build      # into dist/
+npx playwright install chromium
+npm test           # in a real browser; no email is sent
 ```
 
-For more details see [GitHub Flavored Markdown](https://guides.github.com/features/mastering-markdown/).
+`SCREENSHOTS=1 npm test` refreshes the pictures in `docs/`.
 
-### Jekyll Themes
+## Built with
 
-Your Pages site will use the layout and styles from the Jekyll theme you have selected in your [repository settings](https://github.com/AarshOza/AnimeBlog/settings). The name of this theme is saved in the Jekyll `_config.yml` configuration file.
+Plain HTML, [Bootstrap 5](https://getbootstrap.com), [Font Awesome Free](https://fontawesome.com) and [Vite](https://vite.dev). Vercel builds it using `vercel.json`.
 
-### Support or Contact
+## Artwork
 
-Having trouble with Pages? Check out our [documentation](https://docs.github.com/categories/github-pages-basics/) or [contact support](https://github.com/contact) and we’ll help you sort it out.
+Unofficial fan project, not affiliated with or endorsed by the rights holders. The artwork and character names belong to their owners and are not mine to license; credit does not mean permission was given.
+
+| Image | Owner | Taken from |
+|---|---|---|
+| `img/naruto.jpg` | Masashi Kishimoto / Shueisha | [Narutopedia](https://naruto.fandom.com/wiki/File:Naruto_Part_I.png) |
+| `img/goku.jpg` | Bird Studio / Shueisha | [Dragon Ball Wiki](https://dragonball.fandom.com/wiki/File:Goku_anime_profile.png) |
+| `img/asta.jpg` | Yūki Tabata / Shueisha | [Black Clover Wiki](https://blackclover.fandom.com/wiki/File:Asta_profile.png) |
+| `img/guts.jpg` | Kentaro Miura (Studio Gaga) / Hakusensha | [Berserk Wiki](https://berserk.fandom.com/wiki/File:Manga_V38_Guts.png) |
+| `img/anime_heroes*.webp` (header) | The creators and publishers of each series shown | Collage whose maker and source I have not recorded |
+
+The portraits are cropped. The team members and their biographies are made up.
+
+## Changes in 2026
+
+Modernized with [Claude Code](https://claude.com/claude-code). The original is in the git history.
+
+- Bootstrap 4 and jQuery moved to Bootstrap 5, and libraries installed with npm instead of loaded from other sites.
+- The contact form now checks its fields before sending. The logo text is stored here instead of loaded from another site, and the section headers open with the keyboard.
+- Team photos of real people replaced by the characters they are named after, and "Gutz" corrected to "Guts".
+- Smaller images, labelled form fields and image descriptions.
+- Added tests and screenshots, and removed the unused copy of Bootstrap's source.
