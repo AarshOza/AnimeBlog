@@ -39,7 +39,17 @@ Plain HTML, [Bootstrap 5](https://getbootstrap.com), [Font Awesome Free](https:/
 
 ## Artwork
 
-The anime artwork and character names belong to their owners. The team members are placeholders, not real people behind this site.
+Unofficial fan project, not affiliated with or endorsed by the rights holders. The artwork and character names belong to their owners and are not mine to license; credit does not mean permission was given.
+
+| Image | Owner | Taken from |
+|---|---|---|
+| `img/naruto.jpg` | Masashi Kishimoto / Shueisha | [Narutopedia](https://naruto.fandom.com/wiki/File:Naruto_Part_I.png) |
+| `img/goku.jpg` | Bird Studio / Shueisha | [Dragon Ball Wiki](https://dragonball.fandom.com/wiki/File:Goku_anime_profile.png) |
+| `img/asta.jpg` | Yūki Tabata / Shueisha | [Black Clover Wiki](https://blackclover.fandom.com/wiki/File:Asta_profile.png) |
+| `img/guts.jpg` | Kentaro Miura (Studio Gaga) / Hakusensha | [Berserk Wiki](https://berserk.fandom.com/wiki/File:Manga_V38_Guts.png) |
+| `img/anime_heroes*.webp` (header) | The creators and publishers of each series shown | Collage whose maker and source I have not recorded |
+
+The portraits are cropped. The team members and their biographies are made up.
 
 ## Changes in 2026
 
@@ -47,5 +57,6 @@ Modernized with [Claude Code](https://claude.com/claude-code). The original is i
 
 - Bootstrap 4 and jQuery moved to Bootstrap 5, and libraries installed with npm instead of loaded from other sites.
 - The contact form now checks its fields before sending. The logo text is stored here instead of loaded from another site, and the section headers open with the keyboard.
+- Team photos of real people replaced by the characters they are named after, and "Gutz" corrected to "Guts".
 - Smaller images, labelled form fields and image descriptions.
 - Added tests and screenshots, and removed the unused copy of Bootstrap's source.
