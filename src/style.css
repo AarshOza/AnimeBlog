@@ -102,7 +102,7 @@ body {
 @media (max-width: 767px) {
   #showcase {
     min-height: 500px;
-    background: url("../img/anime_heroes_small.webp");
+    background-image: url("../img/anime_heroes_small.webp");
   }
 
   #showcase h1 {

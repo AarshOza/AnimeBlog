@@ -68,6 +68,8 @@ test('invalid or blank input sends nothing', async ({ page }) => {
   await submit.click();
   await fill(form, 'Ada', 'not-an-email', 'Hi');
   await submit.click();
+  await fill(form, 'Ada', 'ada@gmail', 'Hi');
+  await submit.click();
   await fill(form, 'Ada', 'a@example.com', '   ');
   await submit.click();
   expect(sent).toBe(0);
@@ -102,4 +104,19 @@ test('the menu highlights the section on screen', async ({ page }) => {
   const hash = await link.getAttribute('href');
   await page.locator(hash).evaluate((el) => el.scrollIntoView({ behavior: 'instant' }));
   await expect(link).toHaveClass(/active/);
+});
+
+test('an invalid retry clears the earlier result', async ({ page }) => {
+  const form = await openForm(page);
+  await fill(form, 'Ada', 'ada@example.com', 'Hello there');
+  await page.locator('#submit').click();
+  await expect(page.locator('#submitText')).toContainText('sent');
+  await page.locator('#submit').click();
+  await expect(page.locator('#submitText')).toHaveText('');
+});
+
+test('the header art covers the header on a phone', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/');
+  await expect(page.locator('#showcase')).toHaveCSS('background-size', 'cover');
 });

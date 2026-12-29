@@ -14,10 +14,10 @@ export function setupContactForm() {
 
   form.addEventListener('submit', async (event) => {
     event.preventDefault();
+    status.textContent = '';
     form.classList.add('was-validated');
     if (!form.checkValidity()) return;
     button.disabled = true;
-    status.textContent = '';
     const params = {
       app_name: 'AnimeBlog',
       from_name: email.value,
@@ -36,5 +36,7 @@ export function setupContactForm() {
       status.className = 'text-danger';
     }
     button.disabled = false;
+    // Disabling the button drops keyboard focus, which would stop Escape closing a dialog.
+    if (document.activeElement === document.body) button.focus();
   });
 }
