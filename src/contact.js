@@ -21,7 +21,7 @@ export function setupContactForm() {
     const params = {
       app_name: 'AnimeBlog',
       from_name: email.value,
-      to_name: 'aarshoza@gmail.com',
+      to_name: 'aarsh@aarshoza.me',
       message: message.value,
       name: name.value,
     };
