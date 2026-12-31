@@ -4,7 +4,7 @@ A landing page for an imagined anime and manga blog. I first built it in 2020 wh
 
 **Live:** https://anime-blog.vercel.app
 
-It is a design only: there is no blog behind it, and subscribe and the links to social sites are placeholders. The contact form is real and emails me through [EmailJS](https://www.emailjs.com).
+It is a design only: there is no blog behind it, and subscribe and the links to social sites are placeholders. The contact form is real and uses [EmailJS](https://www.emailjs.com), but it may not be sending at the moment (see the [roadmap](ROADMAP.md)).
 
 ![The top of the page](docs/home.png)
 
@@ -50,6 +50,10 @@ Unofficial fan project, not affiliated with or endorsed by the rights holders. T
 | `img/anime_heroes*.webp` (header) | The creators and publishers of each series shown | Collage whose maker and source I have not recorded |
 
 The portraits are cropped. The team members and their biographies are made up.
+
+## Roadmap
+
+What could come next is in [ROADMAP.md](ROADMAP.md).
 
 ## Changes in 2026
 
